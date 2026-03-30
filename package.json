@@ -1,0 +1,26 @@
+{
+  "name": "@ippei523/token-usage-face",
+  "version": "0.1.0",
+  "description": "A terminal character that watches local Codex activity and changes expression from usage pressure.",
+  "type": "module",
+  "publishConfig": {
+    "access": "public"
+  },
+  "bin": {
+    "face": "./src/index.mjs"
+  },
+  "scripts": {
+    "start": "node ./src/index.mjs",
+    "watch": "node ./src/index.mjs watch",
+    "check": "node ./src/index.mjs json > /tmp/face-check.json"
+  },
+  "keywords": [
+    "codex",
+    "cli",
+    "terminal",
+    "ascii",
+    "face",
+    "expression"
+  ],
+  "license": "MIT"
+}
