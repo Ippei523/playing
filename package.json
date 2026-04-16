@@ -1,13 +1,13 @@
 {
   "name": "@ippei523/token-usage-face",
-  "version": "0.1.0",
-  "description": "A terminal character that watches local Codex activity and changes expression from usage pressure.",
+  "version": "0.3.0",
+  "description": "A terminal character that watches local AI activity and changes expression from usage pressure.",
   "type": "module",
   "publishConfig": {
     "access": "public"
   },
   "bin": {
-    "face": "./src/index.mjs"
+    "token-face": "./src/index.mjs"
   },
   "scripts": {
     "start": "node ./src/index.mjs",
